@@ -14,6 +14,8 @@
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <testng.version>7.12.0</testng.version>
         <selenide.version>7.16.2</selenide.version>
+        <javafaker.version>1.0.2</javafaker.version>
+        <allure-selenide.version>2.24.0</allure-selenide.version>
     </properties>
 
     <dependencies>
@@ -29,6 +31,19 @@
             <groupId>org.testng</groupId>
             <artifactId>testng</artifactId>
             <version>${testng.version}</version>
+            <scope>test</scope>
+        </dependency>
+        <dependency>
+            <groupId>io.qameta.allure</groupId>
+            <artifactId>allure-selenide</artifactId>
+            <version>${allure-selenide.version}</version>
+            <scope>compile</scope>
+        </dependency>
+        <!-- Allure TestNG (для интеграции с TestNG) -->
+        <dependency>
+            <groupId>io.qameta.allure</groupId>
+            <artifactId>allure-testng</artifactId>
+            <version>${allure-selenide.version}</version>
             <scope>test</scope>
         </dependency>
     </dependencies>
